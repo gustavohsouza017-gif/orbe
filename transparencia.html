@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Transparência | Orbe</title>
+<meta name="description" content="Como o Orbe usa a API do Mercado Livre: autorização por OAuth 2.0, acesso somente de leitura, recursos consultados e as medidas de segurança e privacidade.">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="icone-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Funnel+Display:wght@500;600;700;800&family=Funnel+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="icone.png" alt="" width="38" height="38">Orbe</a>
+    <nav id="menu" aria-label="Páginas"><a href="index.html">Início</a><a href="recursos.html">Recursos</a><a href="transparencia.html" aria-current="page">Transparência</a></nav>
+    <a class="btn primary small" href="recursos.html">Ver os recursos</a>
+    <button class="burger" type="button" aria-label="Abrir o menu" aria-controls="menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+</header>
+<main>
+
+<div class="page-hero">
+  <div class="wrap">
+    <h1>Como o Orbe usa a API do Mercado Livre.</h1>
+    <p>O acesso é pedido pelo próprio vendedor, serve só para consulta e respeita o ritmo que a API permite.</p>
+  </div>
+</div>
+
+<div class="wrap">
+  <ol class="steps">
+    <li><h3>Você autoriza</h3><p>No login oficial do Mercado Livre, com OAuth 2.0. O Orbe nunca vê a sua senha.</p></li>
+    <li><h3>O Orbe lê a sua conta</h3><p>Anúncios, pedidos, visitas e tarifas de venda da conta que autorizou.</p></li>
+    <li><h3>Calcula os indicadores</h3><p>Faturamento, conversão, cobertura de estoque e margem.</p></li>
+    <li><h3>Atualiza sem pressa</h3><p>A cada três horas. Se a API pedir para esperar, o Orbe espera.</p></li>
+  </ol>
+</div>
+
+<section class="mist" style="margin-top:clamp(72px,9vw,120px)">
+  <div class="wrap split">
+    <div class="pledge">
+      <h2>O Orbe não publica, não altera e não remove nada na sua conta.</h2>
+      <p>Nem anúncio, nem preço, nem estoque. Todas as chamadas são de leitura.</p>
+    </div>
+    <div class="ends">
+      <h3>Recursos consultados</h3>
+      <p>Todos com o método GET.</p>
+      <ul>
+        <li>/users/me <span>conta</span></li>
+        <li>/users/{id}/items/search <span>anúncios</span></li>
+        <li>/items <span>anúncios</span></li>
+        <li>/items/{id}/visits/time_window <span>visitas</span></li>
+        <li>/orders/search <span>pedidos</span></li>
+        <li>/sites/MLB/listing_prices <span>tarifas</span></li>
+        <li>/sites/MLB/categories <span>categorias</span></li>
+        <li>/trends/MLB <span>buscas em alta</span></li>
+        <li>/highlights/MLB/category/{id} <span>mais vendidos</span></li>
+        <li>/products/{id}/items <span>catálogo</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="seguranca">
+  <div class="wrap">
+    <div class="head">
+      <h2>Seus números são seus.</h2>
+      <p>O Orbe foi construído para que os dados de venda continuem só com quem vende.</p>
+    </div>
+    <div class="more">
+      <div><h3>Acesso guardado cifrado</h3><p>As credenciais de acesso à API ficam cifradas com AES-256-GCM.</p></div>
+      <div><h3>Senhas protegidas</h3><p>A senha de entrada é guardada só como resumo scrypt, nunca em texto.</p></div>
+      <div><h3>Dados no seu servidor</h3><p>As informações não são vendidas nem repassadas a terceiros.</p></div>
+      <div><h3>Cada conta vê só o que é seu</h3><p>Os dados de um usuário não aparecem para outro.</p></div>
+      <div><h3>Desconectar apaga o acesso</h3><p>Você desliga a conta nos Ajustes e a autorização guardada é removida.</p></div>
+      <div><h3>Sessão protegida</h3><p>Cookie restrito ao navegador e bloqueio contra envio forjado de formulários.</p></div>
+    </div>
+  </div>
+</section>
+
+<div class="wrap"><div class="close flush">
+    <div><h2>Em implantação.</h2><p>O Orbe está em uso próprio e em fase de implantação. Este site apresenta o que o aplicativo faz e como ele trata os dados da conta.</p><div class="cta"><a class="btn white" href="recursos.html">Ver os recursos</a><a class="btn line" href="index.html">Voltar ao início</a></div></div>
+    <div class="mascot" aria-hidden="true"><svg viewBox="0 0 1024 1024">
+        <defs><linearGradient id="mg2" x1="0" y1=".3" x2="1" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#d4d4d9"/></linearGradient></defs>
+        <rect width="1024" height="1024" fill="#101012"/>
+        <path d="M0 383 875 128 706 1024H0z" fill="url(#mg2)"/>
+        <circle cx="28" cy="962" r="218" fill="#101012"/>
+        <g class="eye-t"><g class="eye-b"><ellipse cx="399" cy="548" rx="40" ry="60" fill="#101012"/><ellipse cx="381" cy="541" rx="10" ry="23" fill="#fff"/></g></g>
+        <g class="eye-t"><g class="eye-b"><ellipse cx="599" cy="522" rx="40" ry="60" fill="#101012"/><ellipse cx="581" cy="515" rx="10" ry="23" fill="#fff"/></g></g>
+        <path d="M449 683q36 34 74-6" stroke="#9a9a9f" stroke-width="10" fill="none" stroke-linecap="round"/>
+      </svg></div>
+  </div></div>
+
+</main>
+<footer>
+  <div class="wrap">
+    <div>
+      <a class="brand" href="index.html"><img src="icone.png" alt="" width="38" height="38">Orbe</a>
+      <p>Orbe é um projeto independente e não é afiliado ao Mercado Livre. A marca Mercado Livre pertence ao seu titular.</p>
+    </div>
+    <div>
+      <h4>Produto</h4>
+      <ul><li><a href="index.html">Início</a></li><li><a href="recursos.html">Recursos</a></li><li><a href="recursos.html#margem">Margem</a></li></ul>
+    </div>
+    <div>
+      <h4>Transparência</h4>
+      <ul><li><a href="transparencia.html">Uso da API</a></li><li><a href="transparencia.html#seguranca">Segurança e privacidade</a></li></ul>
+    </div>
+  </div>
+</footer>
+<script src="site.js" defer></script>
+</body>
+</html>

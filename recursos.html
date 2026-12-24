@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Recursos | Orbe</title>
+<meta name="description" content="Painel, anúncios, lucratividade, comparador, calculadora, mercado, palavras-chave e alertas: o que o Orbe mostra para quem vende no Mercado Livre.">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="icone-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Funnel+Display:wght@500;600;700;800&family=Funnel+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="icone.png" alt="" width="38" height="38">Orbe</a>
+    <nav id="menu" aria-label="Páginas"><a href="index.html">Início</a><a href="recursos.html" aria-current="page">Recursos</a><a href="transparencia.html">Transparência</a></nav>
+    <a class="btn primary small" href="transparencia.html">Como usamos a API</a>
+    <button class="burger" type="button" aria-label="Abrir o menu" aria-controls="menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+</header>
+<main>
+
+<div class="page-hero">
+  <div class="wrap">
+    <h1>Tudo o que o Orbe mostra.</h1>
+    <p>Cada tela responde a uma pergunta que o vendedor faz todo dia. Sem planilha paralela e sem abrir cinco abas.</p>
+  </div>
+</div>
+
+<div class="wrap">
+  <article class="feat">
+    <div><h2>Anúncios</h2><p>Visitas, vendas, conversão e estoque de cada anúncio, do que mais fatura ao que parou de vender.</p></div>
+    <div class="viz"><div class="card rows" aria-hidden="true">
+      <div><i style="--c:#e3e7ef">J</i><p><b>Jogo de Facas Inox 6 Peças com Cepo</b><small>186 vendas, conversão 4,1%</small></p><span class="tag ok">Ativo</span><span>R$ 159,90</span></div>
+          <div><i style="--c:#dfe3ec">M</i><p><b>Mochila Impermeável para Notebook 15.6</b><small>176 vendas, conversão 3,9%</small></p><span class="tag warn">Estoque baixo</span><span>R$ 149,90</span></div>
+          <div><i style="--c:#fdf0b6">S</i><p><b>Suporte Articulado para Notebook</b><small>221 vendas, conversão 4,6%</small></p><span class="tag ok">Ativo</span><span>R$ 119,00</span></div>
+          <div><i style="--c:#fde4ea">G</i><p><b>Garrafa Térmica Inox 1 Litro</b><small>0 vendas em 14 dias</small></p><span class="tag bad">Pausado</span><span>R$ 89,90</span></div>
+    </div></div>
+  </article>
+  <article class="feat" id="margem">
+    <div><h2>Faturar não é lucrar. O Orbe mostra a diferença.</h2>
+      <p>Você informa o custo do produto uma vez. O Orbe desconta comissão, tarifa fixa e imposto com as tarifas do próprio Mercado Livre.</p>
+      <ul class="ticks">
+        <li>Lucro por venda e margem de cada anúncio</li>
+        <li>Resultado em 1, 7, 30, 60 e 90 dias</li>
+        <li>Aviso quando um anúncio vende com prejuízo</li>
+      </ul>
+    </div>
+    <div class="viz draw-on-view"><div class="bill " role="img" aria-label="Exemplo: de um preço de venda de R$ 159,90 saem R$ 70,00 de custo, R$ 19,19 de comissão e tarifa e R$ 9,59 de imposto. Sobram R$ 61,12, margem de 38,2%.">
+          <div class="item"><i>J</i><p><b>Jogo de Facas Inox 6 Peças com Cepo</b><small>Preço de venda R$ 159,90</small></p></div>
+          <div class="stackbar" aria-hidden="true"><u style="--k:0;width:43.8%;background:#cfcfc8"></u><u style="--k:1;width:12%;background:#f59e0b"></u><u style="--k:2;width:6%;background:#e11d48"></u><u style="--k:3;width:38.2%;background:#0e9f6e"></u></div>
+          <div class="lines" aria-hidden="true">
+            <div><i style="--c:#cfcfc8"></i>Custo do produto<span>R$ 70,00</span></div>
+            <div><i style="--c:#f59e0b"></i>Comissão e tarifa fixa<span>R$ 19,19</span></div>
+            <div><i style="--c:#e11d48"></i>Imposto<span>R$ 9,59</span></div>
+            <div class="total"><i style="--c:#0e9f6e"></i><b>Sobra por venda, 38,2%</b><span>R$ 61,12</span></div>
+          </div>
+        </div></div>
+  </article>
+  <article class="feat">
+    <div><h2>Calculadora</h2><p>Diga o custo e a margem que você quer. O Orbe devolve o preço, já com a comissão do tipo de anúncio.</p></div>
+    <div class="viz"><div class="card calc" aria-hidden="true">
+      <p>Custo do produto <b>R$ 47,00</b></p>
+      <p>Margem desejada <b>42,5%</b></p>
+      <p>Tipo de anúncio <b>Clássico</b></p>
+      <p class="res"><span>Preço sugerido</span><b>R$ 119,00</b></p>
+    </div></div>
+  </article>
+  <article class="feat">
+    <div><h2>Palavras-chave</h2><p>Os termos mais usados nos títulos da categoria. Em branco, os que ainda faltam no seu.</p></div>
+    <div class="viz dark"><div class="words" aria-hidden="true">
+      <span>garrafa<b>97%</b></span><span>inox<b>92%</b></span><span>térmica<b>88%</b></span><span class="miss">1 litro<b>61%</b></span><span class="miss">parede dupla<b>44%</b></span><span>café<b>31%</b></span><span>aço<b>28%</b></span><span class="miss">alça<b>22%</b></span>
+    </div></div>
+  </article>
+  <article class="feat">
+    <div><h2>Comparador</h2><p>Até três anúncios lado a lado, para ver qual converte mais e por quê.</p></div>
+    <div class="viz draw-on-view"><div class="card cmp" aria-hidden="true">
+      <div class="best"><b>Suporte Articulado</b><u style="--k:0;width:100%"></u><span>4,6%</span></div>
+      <div><b>Jogo de Facas</b><u style="--k:1;width:89%"></u><span>4,1%</span></div>
+      <div><b>Mochila 15.6</b><u style="--k:2;width:85%"></u><span>3,9%</span></div>
+    </div></div>
+  </article>
+</div>
+
+<section class="mist">
+  <div class="wrap">
+    <div class="head"><h2>Também no Orbe.</h2></div>
+    <div class="more">
+      <div><h3>Painel</h3><p>Faturamento, vendas, visitas e conversão dos últimos 30 dias.</p></div>
+      <div><h3>Mercado</h3><p>As buscas em alta e os produtos mais vendidos por categoria.</p></div>
+      <div><h3>Alertas</h3><p>Estoque acabando, anúncio pausado e preço alterado.</p></div>
+      <div><h3>Pontos de atenção</h3><p>Título curto, poucas fotos, sem frete grátis, estoque no fim.</p></div>
+      <div><h3>Exportar para Excel</h3><p>Anúncios e margens em planilha, com um toque.</p></div>
+      <div><h3>Busca rápida</h3><p>Ache qualquer anúncio pelo nome, de qualquer tela.</p></div>
+      <div><h3>Código de barras</h3><p>Códigos EAN de uso interno para organizar o estoque.</p></div>
+      <div><h3>Cinco períodos</h3><p>O resultado de cada anúncio em 1, 7, 30, 60 e 90 dias.</p></div>
+      <div><h3>Tema claro e escuro</h3><p>Confortável de dia no balcão e à noite em casa.</p></div>
+    </div>
+  </div>
+</section>
+
+<div class="wrap"><div class="close">
+    <div><h2>Seus dados continuam seus.</h2><p>O Orbe só consulta a sua conta. Veja como a autorização funciona e o que é feito para proteger as informações.</p><div class="cta"><a class="btn white" href="transparencia.html">Uso da API e segurança</a></div></div>
+    <div class="mascot" aria-hidden="true"><svg viewBox="0 0 1024 1024">
+        <defs><linearGradient id="mg2" x1="0" y1=".3" x2="1" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#d4d4d9"/></linearGradient></defs>
+        <rect width="1024" height="1024" fill="#101012"/>
+        <path d="M0 383 875 128 706 1024H0z" fill="url(#mg2)"/>
+        <circle cx="28" cy="962" r="218" fill="#101012"/>
+        <g class="eye-t"><g class="eye-b"><ellipse cx="399" cy="548" rx="40" ry="60" fill="#101012"/><ellipse cx="381" cy="541" rx="10" ry="23" fill="#fff"/></g></g>
+        <g class="eye-t"><g class="eye-b"><ellipse cx="599" cy="522" rx="40" ry="60" fill="#101012"/><ellipse cx="581" cy="515" rx="10" ry="23" fill="#fff"/></g></g>
+        <path d="M449 683q36 34 74-6" stroke="#9a9a9f" stroke-width="10" fill="none" stroke-linecap="round"/>
+      </svg></div>
+  </div></div>
+
+</main>
+<footer>
+  <div class="wrap">
+    <div>
+      <a class="brand" href="index.html"><img src="icone.png" alt="" width="38" height="38">Orbe</a>
+      <p>Orbe é um projeto independente e não é afiliado ao Mercado Livre. A marca Mercado Livre pertence ao seu titular.</p>
+    </div>
+    <div>
+      <h4>Produto</h4>
+      <ul><li><a href="index.html">Início</a></li><li><a href="recursos.html">Recursos</a></li><li><a href="recursos.html#margem">Margem</a></li></ul>
+    </div>
+    <div>
+      <h4>Transparência</h4>
+      <ul><li><a href="transparencia.html">Uso da API</a></li><li><a href="transparencia.html#seguranca">Segurança e privacidade</a></li></ul>
+    </div>
+  </div>
+</footer>
+<script src="site.js" defer></script>
+</body>
+</html>

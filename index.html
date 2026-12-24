@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Orbe | Saiba quanto sobra de cada venda no Mercado Livre</title>
+<meta name="description" content="Orbe reúne faturamento, vendas, visitas, estoque e margem dos seus anúncios do Mercado Livre em um só painel. Acesso somente de leitura.">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="icone-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Funnel+Display:wght@500;600;700;800&family=Funnel+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="icone.png" alt="" width="38" height="38">Orbe</a>
+    <nav id="menu" aria-label="Páginas"><a href="index.html" aria-current="page">Início</a><a href="recursos.html">Recursos</a><a href="transparencia.html">Transparência</a></nav>
+    <a class="btn primary small" href="transparencia.html">Como usamos a API</a>
+    <button class="burger" type="button" aria-label="Abrir o menu" aria-controls="menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+</header>
+<main>
+
+<div class="hero">
+  <div class="wrap">
+    <div class="say">
+      <h1>Saiba quanto sobra de cada venda no Mercado Livre.</h1>
+      <p class="lede">O Orbe reúne faturamento, visitas, estoque e margem dos seus anúncios em um painel que cabe na tela do celular.</p>
+      <div class="cta">
+        <a class="btn primary" href="recursos.html">Ver os recursos</a>
+        <a class="btn ghost" href="transparencia.html">Como usamos a API</a>
+      </div>
+    </div>
+    <div class="art">
+      <div class="mascot" aria-hidden="true"><svg viewBox="0 0 1024 1024">
+        <defs><linearGradient id="mg1" x1="0" y1=".3" x2="1" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#d4d4d9"/></linearGradient></defs>
+        <rect width="1024" height="1024" fill="#101012"/>
+        <path d="M0 383 875 128 706 1024H0z" fill="url(#mg1)"/>
+        <circle cx="28" cy="962" r="218" fill="#101012"/>
+        <g class="eye-t"><g class="eye-b"><ellipse cx="399" cy="548" rx="40" ry="60" fill="#101012"/><ellipse cx="381" cy="541" rx="10" ry="23" fill="#fff"/></g></g>
+        <g class="eye-t"><g class="eye-b"><ellipse cx="599" cy="522" rx="40" ry="60" fill="#101012"/><ellipse cx="581" cy="515" rx="10" ry="23" fill="#fff"/></g></g>
+        <path d="M449 683q36 34 74-6" stroke="#9a9a9f" stroke-width="10" fill="none" stroke-linecap="round"/>
+      </svg></div>
+      <div class="cupom" role="img" aria-label="Exemplo de uma venda: preço de R$ 159,90, menos R$ 70,00 de custo, R$ 19,19 de comissão e tarifa e R$ 9,59 de imposto. Sobram R$ 61,12, margem de 38,2%.">
+        <div class="cupom-in" aria-hidden="true">
+          <small>Jogo de Facas Inox 6 Peças</small>
+          <p style="--k:0"><span>Venda</span><span>R$ 159,90</span></p>
+          <p style="--k:1"><span>Custo do produto</span><span>− 70,00</span></p>
+          <p style="--k:2"><span>Comissão e tarifa</span><span>− 19,19</span></p>
+          <p style="--k:3"><span>Imposto</span><span>− 9,59</span></p>
+          <p class="sum" style="--k:4"><span>Sobra</span><span>R$ 61,12</span></p>
+          <em style="--k:5">margem de 38,2%</em>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="facts">
+  <div class="wrap">
+    <div><b>Somente leitura</b><span>O Orbe consulta. Não cria, não edita e não pausa anúncios.</span></div>
+    <div><b>Login oficial</b><span>A autorização é feita no Mercado Livre, com OAuth 2.0.</span></div>
+    <div><b>Acesso cifrado</b><span>Credenciais guardadas com AES-256-GCM.</span></div>
+    <div><b>Atualização a cada 3 h</b><span>Ou na hora, quando você pede.</span></div>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <div class="head">
+      <h2>Um painel, quatro respostas.</h2>
+      <p>O que vende, o que dá lucro e o que precisa de atenção agora.</p>
+    </div>
+    <div class="tour">
+      <div class="tabs" role="tablist" aria-label="Recursos do Orbe">
+        <button class="tab" role="tab" id="t0" aria-controls="p0" aria-selected="true"><b>Painel</b><span>Faturamento, vendas, visitas e conversão dos últimos 30 dias, dia a dia.</span></button>
+        <button class="tab" role="tab" id="t1" aria-controls="p1" aria-selected="false"><b>Anúncios</b><span>Cada anúncio com vendas, conversão e estoque, do que mais fatura ao que parou.</span></button>
+        <button class="tab" role="tab" id="t2" aria-controls="p2" aria-selected="false"><b>Margem</b><span>O que sobra de cada venda depois de custo, comissão, tarifa e imposto.</span></button>
+        <button class="tab" role="tab" id="t3" aria-controls="p3" aria-selected="false"><b>Alertas</b><span>Estoque acabando, anúncio pausado e preço alterado, a cada atualização.</span></button>
+      </div>
+      <div class="panels">
+        <div class="panel on" role="tabpanel" id="p0" aria-labelledby="t0">
+          <div class="sheet"><div class="kpis">
+              <div class="kpi lead"><small>Faturamento</small><b>R$ 174.761</b><em>+6,2% no mês</em></div>
+              <div class="kpi"><small>Conversão</small><b>3,80%</b></div>
+            </div>
+            <div class="chart draw-on-view"><div class="row"><b>Dia a dia</b></div><svg viewBox="0 0 800 200" preserveAspectRatio="none" aria-hidden="true">
+              <defs><linearGradient id="gt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#111113" stop-opacity=".12"/><stop offset="1" stop-color="#111113" stop-opacity="0"/></linearGradient></defs>
+              <g stroke="#e4e4e0" stroke-width="1"><path d="M0 50H800M0 110H800M0 170H800"/></g>
+              <path class="fill" d="M0 150 L40 128 L80 140 L120 104 L160 122 L200 92 L240 112 L280 78 L320 98 L360 70 L400 96 L440 62 L480 84 L520 58 L560 80 L600 46 L640 72 L680 52 L720 66 L760 38 L800 54 V200 H0 Z" fill="url(#gt)"/>
+              <path class="draw" pathLength="1" d="M0 150 L40 128 L80 140 L120 104 L160 122 L200 92 L240 112 L280 78 L320 98 L360 70 L400 96 L440 62 L480 84 L520 58 L560 80 L600 46 L640 72 L680 52 L720 66 L760 38 L800 54" fill="none" stroke="#111113" stroke-width="2.5" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+            </svg></div>
+          </div>
+        </div>
+        <div class="panel" role="tabpanel" id="p1" aria-labelledby="t1"><div class="sheet rows">
+          <div><i style="--c:#e3e7ef">J</i><p><b>Jogo de Facas Inox 6 Peças com Cepo</b><small>186 vendas, conversão 4,1%</small></p><span class="tag ok">Ativo</span><span>R$ 159,90</span></div>
+          <div><i style="--c:#dfe3ec">M</i><p><b>Mochila Impermeável para Notebook 15.6</b><small>176 vendas, conversão 3,9%</small></p><span class="tag warn">Estoque baixo</span><span>R$ 149,90</span></div>
+          <div><i style="--c:#fdf0b6">S</i><p><b>Suporte Articulado para Notebook</b><small>221 vendas, conversão 4,6%</small></p><span class="tag ok">Ativo</span><span>R$ 119,00</span></div>
+          <div><i style="--c:#fde4ea">G</i><p><b>Garrafa Térmica Inox 1 Litro</b><small>0 vendas em 14 dias</small></p><span class="tag bad">Pausado</span><span>R$ 89,90</span></div>
+        </div></div>
+        <div class="panel" role="tabpanel" id="p2" aria-labelledby="t2"><div class="bill sheet" role="img" aria-label="Exemplo: de um preço de venda de R$ 159,90 saem R$ 70,00 de custo, R$ 19,19 de comissão e tarifa e R$ 9,59 de imposto. Sobram R$ 61,12, margem de 38,2%.">
+          <div class="item"><i>J</i><p><b>Jogo de Facas Inox 6 Peças com Cepo</b><small>Preço de venda R$ 159,90</small></p></div>
+          <div class="stackbar" aria-hidden="true"><u style="--k:0;width:43.8%;background:#cfcfc8"></u><u style="--k:1;width:12%;background:#f59e0b"></u><u style="--k:2;width:6%;background:#e11d48"></u><u style="--k:3;width:38.2%;background:#0e9f6e"></u></div>
+          <div class="lines" aria-hidden="true">
+            <div><i style="--c:#cfcfc8"></i>Custo do produto<span>R$ 70,00</span></div>
+            <div><i style="--c:#f59e0b"></i>Comissão e tarifa fixa<span>R$ 19,19</span></div>
+            <div><i style="--c:#e11d48"></i>Imposto<span>R$ 9,59</span></div>
+            <div class="total"><i style="--c:#0e9f6e"></i><b>Sobra por venda, 38,2%</b><span>R$ 61,12</span></div>
+          </div>
+        </div></div>
+        <div class="panel" role="tabpanel" id="p3" aria-labelledby="t3"><div class="alerts">
+          <div style="--k:0"><i style="--c:#d97706"></i><p><b>Estoque para 4 dias</b><small>Mochila Impermeável 15.6</small></p></div>
+          <div style="--k:1"><i style="--c:#e11d48"></i><p><b>Anúncio pausado</b><small>Garrafa Térmica Inox 1 Litro</small></p></div>
+          <div style="--k:2"><i style="--c:#111113"></i><p><b>Preço alterado</b><small>De R$ 129,00 para R$ 119,00</small></p></div>
+        </div></div>
+      </div>
+    </div>
+    <p style="margin-top:18px;font-size:.88rem;color:var(--soft)">As telas deste site usam dados de exemplo.</p>
+  </div>
+</section>
+
+<section class="mist devices">
+  <div class="wrap">
+    <div class="head">
+      <h2>No balcão, no estoque ou no escritório.</h2>
+      <p>O Orbe abre no navegador e se ajusta ao telefone, ao tablet e ao computador. Nada para baixar em loja de aplicativos.</p>
+    </div>
+    <div class="fan" role="img" aria-label="Três telas do Orbe no celular, com dados de exemplo: a lista de anúncios, o painel com o faturamento de 30 dias e a calculadora de margem.">
+      <div class="ph" aria-hidden="true"><div class="scr"><div class="bar"><img src="icone.png" alt="" width="36" height="36">Orbe</div>
+        <div class="body"><h4>Anúncios</h4><p class="sub">12 anúncios ativos</p>
+          <div class="chips"><span class="on">Todos</span><span>Ativos</span><span>Pausados</span></div>
+          <div class="li"><i style="--c:#e3e7ef">J</i><p><b>Jogo de Facas Inox</b><small>186 vendas</small></p><span>R$ 159,90</span></div>
+          <div class="li"><i style="--c:#dfe3ec">M</i><p><b>Mochila Impermeável</b><small>176 vendas</small></p><span>R$ 149,90</span></div>
+          <div class="li"><i style="--c:#fdf0b6">S</i><p><b>Suporte Articulado</b><small>221 vendas</small></p><span>R$ 119,00</span></div>
+          <div class="li"><i style="--c:#dff5ec">L</i><p><b>Luminária de Mesa Led</b><small>265 vendas</small></p><span>R$ 74,50</span></div>
+          <div class="li"><i style="--c:#ececE7">K</i><p><b>Kit 6 Potes Herméticos</b><small>131 vendas</small></p><span>R$ 129,90</span></div>
+          <div class="li"><i style="--c:#fde4ea">G</i><p><b>Garrafa Térmica Inox</b><small>Pausado</small></p><span>R$ 89,90</span></div>
+        </div><div class="nav"><span>Painel</span><span class="on">Anúncios</span><span>Calcular</span><span>Mercado</span><span>Mais</span></div></div></div>
+      <div class="ph" aria-hidden="true"><div class="scr"><div class="bar"><img src="icone.png" alt="" width="36" height="36">Orbe</div>
+        <div class="body"><h4>Painel</h4><p class="sub">Últimos 30 dias</p>
+          <div class="big"><small>Faturamento</small><b>R$ 174.761</b><em>+6,2% no mês</em></div>
+          <div class="two"><div><small>Vendas</small><b>1.841</b></div><div><small>Visitas</small><b>48.440</b></div></div>
+          <div class="two"><div><small>Conversão</small><b>3,80%</b></div><div><small>Margem</small><b>37,8%</b></div></div>
+          <div class="mini draw-on-view"><b>Dia a dia</b><svg viewBox="0 0 800 300" preserveAspectRatio="none" aria-hidden="true">
+              <defs><linearGradient id="gp" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#111113" stop-opacity=".12"/><stop offset="1" stop-color="#111113" stop-opacity="0"/></linearGradient></defs>
+              <g stroke="#e4e4e0" stroke-width="1"><path d="M0 50H800M0 110H800M0 170H800"/></g>
+              <path class="fill" d="M0 150 L40 128 L80 140 L120 104 L160 122 L200 92 L240 112 L280 78 L320 98 L360 70 L400 96 L440 62 L480 84 L520 58 L560 80 L600 46 L640 72 L680 52 L720 66 L760 38 L800 54 V300 H0 Z" fill="url(#gp)"/>
+              <path class="draw" pathLength="1" d="M0 150 L40 128 L80 140 L120 104 L160 122 L200 92 L240 112 L280 78 L320 98 L360 70 L400 96 L440 62 L480 84 L520 58 L560 80 L600 46 L640 72 L680 52 L720 66 L760 38 L800 54" fill="none" stroke="#111113" stroke-width="2.5" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+            </svg></div>
+        </div><div class="nav"><span class="on">Painel</span><span>Anúncios</span><span>Calcular</span><span>Mercado</span><span>Mais</span></div></div></div>
+      <div class="ph" aria-hidden="true"><div class="scr"><div class="bar"><img src="icone.png" alt="" width="36" height="36">Orbe</div>
+        <div class="body"><h4>Calculadora</h4><p class="sub">Preço para a margem que você quer</p>
+          <div class="chips"><span>Tenho o preço</span><span class="on">Quero margem</span></div>
+          <div class="f"><small>Custo do produto</small><b>R$ 47,00</b></div>
+          <div class="f"><small>Margem desejada</small><b>42,5%</b></div>
+          <div class="f"><small>Tipo de anúncio</small><b>Clássico</b></div>
+          <div class="f"><small>Comissão</small><b>12%</b></div>
+          <div class="out"><small>Preço sugerido</small><b>R$ 119,00</b></div>
+        </div><div class="nav"><span>Painel</span><span>Anúncios</span><span class="on">Calcular</span><span>Mercado</span><span>Mais</span></div></div></div>
+    </div>
+    <div class="more four">
+      <div><h3>Instala na tela inicial</h3><span>No celular, abre em tela cheia, como um aplicativo.</span></div>
+      <div><h3>Tema claro e escuro</h3><span>Você escolhe, ou ele segue o aparelho.</span></div>
+      <div><h3>Feito para o polegar</h3><span>A navegação fica na parte de baixo da tela.</span></div>
+      <div><h3>Planilhas em um toque</h3><span>Anúncios e margens exportados para Excel.</span></div>
+    </div>
+  </div>
+</section>
+
+<div class="wrap"><div class="close">
+    <div><h2>Veja tudo o que o Orbe mostra.</h2><p>Oito telas para acompanhar a operação, e uma página inteira sobre como os dados da sua conta são tratados.</p><div class="cta"><a class="btn white" href="recursos.html">Conhecer os recursos</a><a class="btn line" href="transparencia.html">Uso da API e segurança</a></div></div>
+    <div class="mascot" aria-hidden="true"><svg viewBox="0 0 1024 1024">
+        <defs><linearGradient id="mg2" x1="0" y1=".3" x2="1" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#d4d4d9"/></linearGradient></defs>
+        <rect width="1024" height="1024" fill="#101012"/>
+        <path d="M0 383 875 128 706 1024H0z" fill="url(#mg2)"/>
+        <circle cx="28" cy="962" r="218" fill="#101012"/>
+        <g class="eye-t"><g class="eye-b"><ellipse cx="399" cy="548" rx="40" ry="60" fill="#101012"/><ellipse cx="381" cy="541" rx="10" ry="23" fill="#fff"/></g></g>
+        <g class="eye-t"><g class="eye-b"><ellipse cx="599" cy="522" rx="40" ry="60" fill="#101012"/><ellipse cx="581" cy="515" rx="10" ry="23" fill="#fff"/></g></g>
+        <path d="M449 683q36 34 74-6" stroke="#9a9a9f" stroke-width="10" fill="none" stroke-linecap="round"/>
+      </svg></div>
+  </div></div>
+
+</main>
+<footer>
+  <div class="wrap">
+    <div>
+      <a class="brand" href="index.html"><img src="icone.png" alt="" width="38" height="38">Orbe</a>
+      <p>Orbe é um projeto independente e não é afiliado ao Mercado Livre. A marca Mercado Livre pertence ao seu titular.</p>
+    </div>
+    <div>
+      <h4>Produto</h4>
+      <ul><li><a href="index.html">Início</a></li><li><a href="recursos.html">Recursos</a></li><li><a href="recursos.html#margem">Margem</a></li></ul>
+    </div>
+    <div>
+      <h4>Transparência</h4>
+      <ul><li><a href="transparencia.html">Uso da API</a></li><li><a href="transparencia.html#seguranca">Segurança e privacidade</a></li></ul>
+    </div>
+  </div>
+</footer>
+<script src="site.js" defer></script>
+</body>
+</html>
